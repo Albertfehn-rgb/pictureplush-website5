@@ -1,0 +1,10 @@
+PICTUREPLUSH – CHECKLISTE VOR LIVEGANG
+
+1. Vollständige Hausnummer und ladungsfähige Anschrift eintragen.
+2. Geschäftliche E-Mail-Adresse und ggf. Telefonnummer ergänzen.
+3. Rechtsform, Registerdaten, USt-IdNr./W-IdNr. und Umsatzsteuerhinweis prüfen.
+4. Zahlungsarten, Vertragsschluss, Bestellbestätigung und Vertragstextspeicherung ergänzen.
+5. Datenschutz an tatsächliches Hosting, Shop, Zahlungen, Kontakt und Analyse-Tools anpassen.
+6. AGB und Impressum juristisch prüfen lassen.
+7. Versandkosten und DHL-Produkt vor Veröffentlichung erneut prüfen.
+8. Bestellbutton bei echtem Checkout eindeutig zahlungspflichtig beschriften.
